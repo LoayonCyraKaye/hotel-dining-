@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Horizon | In-Room Dining</title>
+    <style>
+        :root {
+            --gold: #c5a059;
+            --dark: #1a1a1a;
+            --light: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-text h1 { font-size: 3rem; margin-bottom: 0.5rem; letter-spacing: 2px; }
+        .hero-text p { font-style: italic; font-size: 1.2rem; }
+
+        .container {
+            max-width: 1000px;
+            margin: -50px auto 50px;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        .menu-section { margin-bottom: 40px; }
+        .category-title {
+            text-align: center;
+            border-bottom: 2px solid var(--gold);
+            display: inline-block;
+            margin: 0 auto 30px;
+            width: 100%;
+            padding-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            border-bottom: 1px dotted #ccc;
+            padding-bottom: 10px;
+        }
+
+        .item-info h3 { margin: 0; font-size: 1.1rem; }
+        .item-info p { margin: 5px 0 0; font-size: 0.9rem; color: #666; }
+        .price { font-weight: bold; color: var(--gold); }
+
+        .cta-box {
+            background: var(--dark);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .btn {
+            background: var(--gold);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 15px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .btn:hover { opacity: 0.9; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="hero-text">
+        <h1>Grand Horizon Dining</h1>
+        <p>Exquisite flavors delivered to your door</p>
+    </div>
+</header>
+
+<div class="container">
+    <section class="menu-section">
+        <h2 class="category-title">Morning Classics</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Continental Plate</h3>
+                    <p>Fresh pastries, seasonal fruits, and artisan jams.</p>
+                </div>
+                <span class="price">$18</span>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Avocado Tartine</h3>
+                    <p>Poached eggs, sourdough, and chili flakes.</p>
+                </div>
+                <span class="price">$22</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2 class="category-title">Signature Entrees</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Truffle Butter Filet</h3>
+                    <p>8oz beef tenderloin with roasted root vegetables.</p>
+                </div>
+                <span class="price">$45</span>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Wild Mushroom Risotto</h3>
+                    <p>Arborio rice, porcini, and aged parmesan.</p>
+                </div>
+                <span class="price">$28</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="cta-box">
+        <h2>Ready to Order?</h2
+        <a href="#" class="btn">Place Digital Order</a>
+    </div>
+</div>
+
+</body>
+</html>
